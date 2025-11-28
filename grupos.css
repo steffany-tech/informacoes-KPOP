@@ -1,0 +1,36 @@
+h1{
+    text-size-adjust: 25px;
+}
+
+h2{
+    text-size-adjust: 25px;
+}
+
+h3{
+    text-size-adjust: 25px;
+}
+
+h4{
+    text-size-adjust: 25px;
+}
+
+h5{
+    text-size-adjust: 25%;
+}
+
+.navbar{
+    text-align: center;
+    overflow: auto;
+    background-color: rgb(111, 184, 226);
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar a{
+    color: black;
+}
+
+body{
+    width: 40%;
+    margin: 0 auto;
+   
+}

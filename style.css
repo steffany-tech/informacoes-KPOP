@@ -1,0 +1,21 @@
+.navbar{
+    text-align: center;
+    overflow: auto;
+    background-color: rgb(111, 184, 226);
+   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.navbar a{
+    color: black;
+}
+
+body{
+    width: 40%;
+    margin: 0 auto;
+   
+}
+
+div{
+    margin-top: 20px;
+    align-items: center;
+}
