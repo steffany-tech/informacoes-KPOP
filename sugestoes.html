@@ -3,24 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="/css/sgs.css">
+    <title>Sugestões</title>
 </head>
 <body>
-    <div class="navbar">
-<a href="/html/oque.html"></a>
-<a href="/html/grupos.html"></a>
-<a href="/html/sugestoes.html"></a>
-<a href="/html/tipos.html"></a>
+    
+  <div class="navbar">
+ <a href="index.html">Home</a>
+<a href="oque.html">O que é?</a>
+<a href="grupos.html">Grupos</a>
+<a href="sugestoes.html">Sugestões</a>
     </div>
 
 
+
 <h1>Sugira um conteúdo para o nosso site!</h1>
-    <form action="">
+    <form action="index.html">
         <div class="formulario-campo">
             <label for="Nome">Nome:</label>
             <input type="text" id="nome" name="nome">
         </div>
-
+<br>
         <div class="formulario-campo">
             <label for="assunto">Assunto</label>
             <select name="assunto" id="assunto">
@@ -29,12 +32,12 @@
                 <option value="reclamacao">Reclamaçao</option>
             </select>
         </div>
-
+<br>
         <div class="formulario-campo">
             <label for="mensagem">Texto</label>
             <textarea id="mensagem" name="mensagem"></textarea>
         </div>
-
+<br>
         <button type="submit" id="enviar-btn">Enviar</button>
     </form>
     <script src="/js/javascript.js"></script>
